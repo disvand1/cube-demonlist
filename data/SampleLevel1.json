@@ -1,10 +1,12 @@
 {
-    "id": 3979721,
-    "name": "Cataclysm + 1 3x3",
-    "author": "Ggb0y",
+    "id": 57436521,
+    "name": "Cataclysm",
+    "author": "Ggb0Y",
+    "creators": [],
     "verifier": "Team Balu",
     "verification": "https://www.youtube.com/watch?v=B4ewTGRgz9o",
-    "percentToQualify": 100,
+    "percentToQualify": "100",
+    "password": "test",
     "records": [
         {
             "user": "Sample_Victor_1",
