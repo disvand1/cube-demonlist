@@ -1,6 +1,6 @@
 {
     "id": 57436521,
-    "name": "Cataclysm + 1 3x3",
+    "name": "Cataclysm + 3x3",
     "author": "Ggb0Y",
     "creators": [],
     "verifier": "Team Balu",
@@ -8,11 +8,5 @@
     "percentToQualify": "100",
     "password": "",
     "records": [
-        {
-            "user": "Sample_Victor_1",
-            "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
-            "percent": 100,
-            "hz": 360
-        }
     ]
 }
