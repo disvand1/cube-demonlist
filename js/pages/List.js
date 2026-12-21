@@ -134,7 +134,7 @@ export default {
                         The attempt starts when you enter the level, die, or click your restart keybind.
                     </p>
                     <p>
-                        The cube must be solved (no +2 or pops) by the last input required to complete the level. You also MAY NOT do any more turns to your cube after the last input. If you do, your record will be invalidated.
+                        The cube must be solved (no +2 or pops) by the last input required to complete the level. You also MAY NOT do any more turns to your cube after the last input required to beat the level. If you do, your record will be invalidated. (Any attempts to create a loophole for this rule will have your record denied.)
                     </p>
                     <p>
                         Handscrambling is allowed on 5x5, 6x6, 7x7, and Megaminx. The handscramble must be scrambled well, and will come down to the opinion of the record reviewer if it is scrambled adequately.
