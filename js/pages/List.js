@@ -100,7 +100,7 @@ export default {
                     </template>
                     <h3>Submission Requirements</h3>
                     <p>
-                        Achieved the record without using hacks (however, FPS bypass is allowed, up to 360fps)
+                        Achieved the record without using hacks (Exceptions: CBF, FPS Bypass). We follow pointercrate and AREDL's rules, so Physics bypass is not allowed
                     </p>
                     <p>
                         Achieved the record on the level that is listed on the site - please check the level ID before you submit a record
@@ -109,19 +109,38 @@ export default {
                         Have either source audio or clicks/taps in the video. Edited audio only does not count
                     </p>
                     <p>
-                        The recording must have a previous attempt and entire death animation shown before the completion, unless the completion is on the first attempt. Everyplay records are exempt from this
+                        The recording must have a previous attempt and entire death animation shown before the completion, unless the completion is on the first attempt. The recording also must show you pressing the 'next scramble' button in csTimer before the attempt. No cuts are allowed between showing you clicking the next scramble button and when you begin your attempt.
                     </p>
                     <p>
-                        The recording must also show the player hit the endwall, or the completion will be invalidated.
+                        The recording must also show the endscreen, and have a valid cheat indicator on the endscreen (unless you are vanilla) or the completion will be invalidated.
                     </p>
                     <p>
                         Do not use secret routes or bug routes
                     </p>
                     <p>
-                        Do not use easy modes, only a record of the unmodified level qualifies
+                        Hand cam is required
                     </p>
                     <p>
-                        Once a level falls onto the Legacy List, we accept records for it for 24 hours after it falls off, then afterwards we never accept records for said level
+                        Speedhack completions are not accepted
+                    </p>
+                    <p>
+                        Raw footage of atleast 5 minutes in length is required for top 3 completions/verifications (subject to change after more records) to verify the legitimacy of the scrambles (dual audio tracks is optional)
+                    </p>
+                    <h4>Solve Requirements</h4>
+                    <p>
+                        Misscrambles are allowed, but you have to follow the scramble close enough. (2x2, Pyraminx, and Skewb requires correct scrambling as they are sprint events)
+                    </p>
+                    <p>
+                        The attempt starts when you enter the level, die, or click your restart keybind.
+                    </p>
+                    <p>
+                        The cube must be solved (no +2 or pops) by the last input required to complete the level. You also MAY NOT do any more turns to your cube after the last input. If you do, your record will be invalidated.
+                    </p>
+                    <p>
+                        Handscrambling is allowed on 5x5, 6x6, 7x7, and Megaminx. The handscramble must be scrambled well, and will come down to the opinion of the record reviewer if it is scrambled adequately.
+                    </p>
+                    <p>
+                        The cube must stay in frame for the entire solve, and may not completely leave the camera's vision
                     </p>
                 </div>
             </div>
