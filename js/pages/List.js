@@ -109,7 +109,7 @@ export default {
                         Have either source audio or clicks/taps in the video. Edited audio only does not count
                     </p>
                     <p>
-                        The recording must have a previous attempt and entire death animation shown before the completion, unless the completion is on the first attempt. The recording also must show you pressing the 'next scramble' button in csTimer before the attempt. No cuts are allowed between showing you clicking the next scramble button and when you begin your attempt.
+                        The recording must have a previous attempt and entire death animation shown before the completion, unless the completion is on the first attempt. The recording also must show you pressing the 'next scramble' button in csTimer before the attempt. No cuts are allowed between showing you clicking the next scramble button and when you begin your attempt. Completions before 20/12/2026 bypass this rule.
                     </p>
                     <p>
                         The recording must also show the endscreen, and have a valid cheat indicator on the endscreen (unless you are vanilla) or the completion will be invalidated.
@@ -124,7 +124,7 @@ export default {
                         Speedhack completions are not accepted
                     </p>
                     <p>
-                        Raw footage of atleast 5 minutes in length is required for top 3 completions/verifications (subject to change after more records) to verify the legitimacy of the scrambles (dual audio tracks is optional)
+                        Raw footage of atleast 5 minutes in length is required for top 3 completions/verifications (subject to change after more records) to verify the legitimacy of the scrambles (dual audio tracks is optional). Records before 20/12/2026 bypass this rule
                     </p>
                     <h4>Solve Requirements</h4>
                     <p>
