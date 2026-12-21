@@ -9,6 +9,19 @@
     --color-on-error: white;
 }
 
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo__img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
 main.dark,
 header.dark {
     color-scheme: dark;
