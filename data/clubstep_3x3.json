@@ -9,17 +9,17 @@
     "password": "",
     "records": [
         {
+            "user": "FMCuber",
+            "link": "https://www.youtube.com/watch?v=0nL7PDpUQQc",
+            "percent": 100,
+            "hz": 240
+        },
+        {
             "user": "RapiDashing",
             "link": "https://youtube.com/shorts/eNlN5f5F76g?si=4IHcUNODJ7O6Figh",
             "percent": 100,
             "hz": 120,
             "mobile": true
-        },
-        {
-            "user": "FMCuber",
-            "link": "https://www.youtube.com/watch?v=0nL7PDpUQQc",
-            "percent": 100,
-            "hz": 240
         }
     ]
 }
