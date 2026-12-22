@@ -12,8 +12,8 @@
             "user": "RapiDashing",
             "link": "https://www.youtube.com/shorts/Oso3MgiH_wY",
             "percent": 100,
-            mobile: true
-            "hz": 240
+            "hz": 240,
+            "mobile": true
         }
     ]
 }
