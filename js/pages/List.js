@@ -100,6 +100,9 @@ export default {
                     </template>
                     <h3>Submission Requirements</h3>
                     <p>
+                        FULL RULES LIST IS IN #submission-rules IN THE DISCORD
+                    </p>
+                    <p>
                         Achieved the record without using hacks (Exceptions: CBF, FPS Bypass). We follow pointercrate and AREDL's rules, so Physics bypass is not allowed
                     </p>
                     <p>
