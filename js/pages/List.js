@@ -112,6 +112,9 @@ export default {
                         Have either source audio or clicks/taps in the video. Edited audio only does not count
                     </p>
                     <p>
+                        Have a CPS or click indicator in your completion if you are using a mod menu/megahack. Completions before 20/12/2026 bypass this rule
+                    </p>
+                    <p>
                         The recording must have a previous attempt and entire death animation shown before the completion, unless the completion is on the first attempt. The recording also must show you pressing the 'next scramble' button in csTimer before the attempt. No cuts are allowed between showing you clicking the next scramble button and when you begin your attempt. Completions before 20/12/2026 bypass this rule.
                     </p>
                     <p>
