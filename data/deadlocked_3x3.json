@@ -13,6 +13,12 @@
             "link": "https://www.youtube.com/watch?v=MKplLsHVA6Q",
             "percent": 100,
             "hz": 240
+        },
+        {
+            "user": "RapiDashing",
+            "link": "https://www.youtube.com/watch?v=bjba--rYEMc",
+            "percent": 100,
+            "hz": 120
         }
     ]
 }
