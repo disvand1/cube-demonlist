@@ -8,5 +8,11 @@
     "percentToQualify": "100",
     "password": "",
     "records": [
+        {
+            "user": "RapiDashing",
+            "link": "https://www.youtube.com/watch?v=bjba--rYEMc",
+            "percent": 100,
+            "hz": 120,
+        }
     ]
 }
