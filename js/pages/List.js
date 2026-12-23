@@ -124,29 +124,41 @@ export default {
                         Do not use secret routes or bug routes
                     </p>
                     <p>
-                        Hand cam is required
+                        Hand cam for the cube is required, although hand cam for clicks is optional.
                     </p>
                     <p>
                         Speedhack completions are not accepted
                     </p>
                     <p>
-                        Raw footage of atleast 5 minutes in length is required for top 3 completions/verifications (subject to change after more records) to verify the legitimacy of the scrambles (dual audio tracks is optional). Records before 20/12/2026 bypass this rule
+                        Raw footage of atleast 5 minutes in length is required for top 3 completions/verifications (subject to change after more records) to verify the legitimacy of the scrambles (dual audio tracks is optional). Completions before 20/12/2026 bypass this rule
+                    </p>
+                    <p>
+                        If you are using a liveplay (one camera recording your monitor and your cube at the same time), you must have the cube and the ENTIRE monitor visible with no obstructions (other than your hand and the cube). Completions before 20/12/2026 bypass this rule
+                    </p>
+                    <p>
+                        You are NOT allowed to pause during a completion
                     </p>
                     <h4>Solve Requirements</h4>
                     <p>
-                        Misscrambles are allowed, but you have to follow the scramble close enough. (2x2, Pyraminx, and Skewb requires correct scrambling as they are sprint events)
+                        Misscrambles are allowed, but you have to follow the scramble close enough. If a scramble is incorrect, it would be at the discretion of the reviewer. (2x2, Pyraminx, and Skewb requires correct scrambling as they are sprint events)
                     </p>
                     <p>
-                        The attempt starts when you enter the level, die, or click your restart keybind.
+                        You are allowed to start scrambling from an unsolved state and not solve the entire puzzle again. (exceptions: 2x2, skewb, pyraminx)
                     </p>
                     <p>
-                        The cube must be solved (no +2 or pops) by the last input required to complete the level. You also MAY NOT do any more turns to your cube after the last input required to beat the level. If you do, your record will be invalidated. (Any attempts to create a loophole for this rule will have your record denied.)
+                        You are allowed 15 seconds of inspection before you start your attempt, if you go over 15 seconds, your record gets denied. You do not have to time this yourself, as the reviewer will time it themselves if it seems that it is close to 15 seconds.
                     </p>
                     <p>
-                        Handscrambling is allowed on 5x5, 6x6, 7x7, and Megaminx. The handscramble must be scrambled well, and will come down to the opinion of the record reviewer if it is scrambled adequately.
+                        The attempt starts when you start moving in the level. (You may not solve when you are fading into the level, or in the pause after you die). You may only use one unique scramble per attempt.
                     </p>
                     <p>
-                        The cube must stay in frame for the entire solve, and may not completely leave the camera's vision
+                        The cube must be solved (no +2s allowed) by the last input required to complete the level. You also MAY NOT do any more turns to your cube after the last input required to beat the level. If you do, your record will be invalidated. (Exception: Doing your last turn while inputting your last click of the level.) (Any attempts to create a loophole for this rule will have your record denied.)
+                    </p>
+                    <p>
+                        Handscrambling is allowed on 4x4, 5x5, 6x6, 7x7, and Megaminx. The handscramble must be scrambled well, and will come down to the opinion of the record reviewer if it is scrambled adequately.
+                    </p>
+                    <p>
+                        The cube must stay in frame for the entire solve, and may not completely leave the camera's vision.
                     </p>
                 </div>
             </div>
