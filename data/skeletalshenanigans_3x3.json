@@ -3,10 +3,16 @@
     "name": "Skeletal Shenanigans + 3x3",
     "author": "YoReid",
     "creators": [],
-    "verifier": "FMCuber",
-    "verification": "https://youtu.be/PoT_FwIzoHU?si=iLxbzY06wS0qB0Pf",
+    "verifier": "Team Balu",
+    "verification": "https://www.youtube.com/watch?v=7P5yskQX3b4",
     "percentToQualify": "100",
     "password": "",
     "records": [
+        {
+            "user": "FMCuber",
+            "link": "https://www.youtube.com/watch?v=PoT_FwIzoHU",
+            "percent": 100,
+            "hz": 240
+        }
     ]
 }
