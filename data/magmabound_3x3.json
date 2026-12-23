@@ -3,10 +3,16 @@
     "name": "Magma Bound + 3x3",
     "author": "ScorchVx",
     "creators": [],
-    "verifier": "RapiDashing",
-    "verification": "https://www.youtube.com/watch?v=BwZ7VXP1IrU",
+    "verifier": "Team Balu",
+    "verification": "https://www.youtube.com/watch?v=HS8sKv3dC-8",
     "percentToQualify": "100",
     "password": "",
     "records": [
+        {
+            "user": "RapiDashing",
+            "link": "https://www.youtube.com/watch?v=BwZ7VXP1IrU",
+            "percent": 100,
+            "hz": 240
+        }
     ]
 }
